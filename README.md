@@ -2,9 +2,6 @@
 Code and data for benchmarking rule-based, feature-based machine learning, and temporal CNN occupancy counters using low-resolution thermopile array sensors (Grid-EYE 8×8 and HTPA 32×32) under clean and thermal interference conditions involving static heat sources.
 
 This repository accompanies the manuscript *"From In-Domain Accuracy to Cross-Domain Robustness: Benchmarking Thermopile-Based Occupancy Estimation under Thermal Interference,"* which has been submitted to **MDPI Sensors** and is currently under review. The associated preprint and research artifacts are archived on Zenodo: https://doi.org/10.5281/zenodo.25249881.
-Code and data for benchmarking rule-based, feature-based ML, and temporal-CNN
-occupancy counters on low-resolution thermopile array sensors (Grid-EYE 8x8
-and HTPA 32x32), under clean and interference (static heat source) conditions.
 
 ## What's here
 
